@@ -20,9 +20,9 @@ main{display:grid;grid-template-columns:240px 1fr;gap:9%;padding:54px 0 15px}
 aside{position:sticky;top:28px;align-self:start;font:17px/1.48 var(--ui)}
 svg{width:174px;display:block;margin-bottom:22px}
 h1,h2,h3{font:normal 36px/1.18 var(--ui);letter-spacing:-.02em;margin:0 0 13px}
-h2{font-size:34px;margin:7px 0 19px}h3{font-size:23px;margin-bottom:5px}
-small,time,code,footer{font:13px/1.5 var(--mono)}
-small{letter-spacing:.12em;color:var(--green)}
+h3{font-size:23px;margin-bottom:5px}
+h2,time,code,footer{font:13px/1.5 var(--mono)}
+h2{letter-spacing:.12em;color:var(--green);margin:0 0 18px}h2:last-child{margin:0}h2+article{margin-top:0}
 time,em,footer,.meta{color:var(--fine)}
 .meta{border-top:1px solid var(--line);padding-top:19px;margin:22px 0 12px}
 aside a,.topics{color:var(--green)}.topics{font:17px/1.6 var(--ui);word-spacing:3px}
@@ -30,8 +30,8 @@ section{border-bottom:1px solid var(--line);padding-bottom:31px;margin-bottom:29
 article{display:grid;grid-template-columns:76px 1fr;margin-top:26px}time{padding-top:4px}
 p{margin:0 0 15px}article p{margin:8px 0 0}em{font:italic 16px/1.4 var(--ui);display:block}
 section:last-child{margin-bottom:0}footer{border:none}
-@media(max-width:800px){main{display:block;padding-top:26px}aside{position:static;padding-bottom:24px;margin-bottom:25px;border-bottom:1px solid var(--line);font-size:15px}svg{float:right;width:26%;margin:0 0 8px 8px}h1{font-size:30px}.meta{clear:both;margin:12px 0 6px;padding:0;border:0}.meta br{display:none}header,nav{gap:12px;font-size:15px}header b{display:none}article{display:block}time{display:block;margin-bottom:6px}body{font-size:18px}h2{font-size:29px}.switch{gap:6px}.switch button+button{padding-left:10px}}
-@media(max-width:380px){header,nav{gap:7px;font-size:14px}h1{font-size:26px}}ul{padding-left:1.12em;margin:12px 0 0}li+li{margin-top:7px}li::marker{color:var(--green)}section:target small{border-bottom:1px solid var(--green)}
+@media(max-width:800px){main{display:block;padding-top:26px}aside{position:static;padding-bottom:24px;margin-bottom:25px;border-bottom:1px solid var(--line);font-size:15px}svg{float:right;width:26%;margin:0 0 8px 8px}h1{font-size:30px}.meta{clear:both;margin:12px 0 6px;padding:0;border:0}.meta br{display:none}header,nav{gap:12px;font-size:15px}header b{display:none}article{display:block}time{display:block;margin-bottom:6px}body{font-size:18px}.switch{gap:6px}.switch button+button{padding-left:10px}}
+@media(max-width:380px){header,nav{gap:7px;font-size:14px}h1{font-size:26px}}ul{padding-left:1.12em;margin:12px 0 0}li+li{margin-top:7px}li::marker{color:var(--green)}section:target h2{border-bottom:1px solid var(--green)}
 @media(max-width:980px){header{flex-wrap:wrap;padding:12px 0;gap:10px}header b{display:block}nav{order:3;width:100%;justify-content:space-between;gap:10px;flex-wrap:wrap}nav a{padding:4px 0}}
 @media(max-width:600px){nav{display:grid;grid-template-columns:repeat(4,auto);row-gap:2px;font-size:clamp(12px,3.7vw,16px)}}
 </style></head>
@@ -45,51 +45,44 @@ section:last-child{margin-bottom:0}footer{border:none}
 <div class="meta"><code>Python · C++</code><br> <span><span lang="en">English &amp; Mandarin</span><span lang="zh-CN">中文与英语</span></span></div>
 <a href="https://github.com/corbin-chen">GitHub ↗</a></aside>
 <div><section id="about">
-<small>01  /  PROFILE</small>
-<h2><span lang="en">About me</span><span lang="zh-CN">关于我</span></h2>
+<h2>01 / <span lang="en">PROFILE</span><span lang="zh-CN">关于我</span></h2>
 <p><span lang="en">I study Financial Technology at the School of Finance, Renmin University of China. I’m interested in how people and algorithms make decisions when information is incomplete.</span><span lang="zh-CN">我在中国人民大学财政金融学院学习金融科技。我关心的是，信息不完整时，人与算法各自怎样做决策。</span></p>
 <p><span lang="en">One question I’m exploring starts with course registration. When two classes are on different campuses, a seat in one may change the value of the other. How should a bidding system let students express that trade-off?</span><span lang="zh-CN">最近，我从选课想起了一个问题。两门课分属不同校区时，选上其中一门，可能会改变另一门课对我的价值。竞价机制该怎样让学生表达这种取舍？</span></p>
 <div class="topics"><span lang="en">Mechanism design  ·  Online learning  ·  Quantitative finance</span><span lang="zh-CN">机制设计　·　在线学习　·　量化金融</span></div>
 </section>
 <section id="publications">
-<small>02  /  PUBLICATIONS</small>
-<h2><span lang="en">Publications</span><span lang="zh-CN">论文</span></h2>
+<h2>02 / <span lang="en">PUBLICATIONS</span><span lang="zh-CN">论文</span></h2>
 </section>
 <section id="research">
-<small>03  /  RESEARCH</small>
-<h2><span lang="en">Research projects</span><span lang="zh-CN">科研项目</span></h2>
+<h2>03 / <span lang="en">RESEARCH</span><span lang="zh-CN">科研项目</span></h2>
 <article><time>2026</time><div><h3><span lang="en">Overlooked by the System: The Risk of “Disembedding” for Urban Older Adults in Digital Healthcare Systems and the Restructuring of Social Support Systems</span><span style="line-height:1.5" lang="zh-CN">被系统忽略的银发族：数字医疗系统中的城市老年人“脱嵌”风险与社会支持体系重构</span></h3>
 <em><span lang="en">Team member · Qiushi Academic Research Program · Beijing municipal approval</span><span lang="zh-CN">组员 · “求是学术”品牌研究项目 · 北京市级立项</span></em>
 <ul><li><span lang="en">Our team studies how the shift to online healthcare can exclude older adults in cities and how social support could help them access care.</span><span lang="zh-CN">研究城市老年人在医疗服务数字化过程中面临的就医障碍，以及社会支持如何帮助他们获得医疗服务。</span></li>
 <li><span lang="en">I wrote the project background and part of the research plan, and helped the team evaluate approaches to data analysis and the use of AI.</span><span lang="zh-CN">我撰写了项目背景和部分研究方案，参与讨论数据分析方法及如何在研究中引入 AI。</span></li></ul></div></article>
 </section>
 <section id="competitions">
-<small>04  /  COMPETITIONS</small>
-<h2><span lang="en">Modeling competitions</span><span lang="zh-CN">学科竞赛</span></h2>
+<h2>04 / <span lang="en">COMPETITIONS</span><span lang="zh-CN">学科竞赛</span></h2>
 <article><time>2026</time><div><h3><span lang="en">The 2026 Mathematical Contest in Modeling (MCM)</span><span lang="zh-CN">2026 年美国大学生数学建模竞赛（MCM）</span></h3>
 <em><span lang="en">Modeler · Problem C · Successful Participant</span><span lang="zh-CN">建模手 · C 题 · Successful Participant</span></em>
 <ul><li><span lang="en">I proposed a constrained maximum a posteriori model to fit the data and explored ways to construct the prior distribution.</span><span lang="zh-CN">提出采用带约束的最大后验概率模型拟合数据，并探讨先验分布的构造方法。</span></li>
 <li><span lang="en">I wrote much of the data analysis section of our team report.</span><span lang="zh-CN">承担了团队报告中大部分数据分析内容的撰写工作。</span></li></ul></div></article>
 </section>
 <section id="experience">
-<small>05  /  INTERNSHIPS</small>
-<h2><span lang="en">Internship experience</span><span lang="zh-CN">实习经历</span></h2>
+<h2>05 / <span lang="en">INTERNSHIPS</span><span lang="zh-CN">实习经历</span></h2>
 <article><time>2026</time><div><h3><span lang="en">Operations intern</span><span lang="zh-CN">运营实习生</span></h3>
 <em><span lang="en">June–July · Market data and financial operations</span><span lang="zh-CN">6 月至 7 月 · 行情数据与财务运营</span></em>
 <ul><li><span lang="en">After each trading day, I imported, cleaned and validated large volumes of tick-by-tick market data.</span><span lang="zh-CN">收盘后负责批量导入、清洗和校验逐笔行情数据。</span></li>
 <li><span lang="en">I prepared product onboarding documents, drafted portions of contracts and assisted with day-to-day financial operations.</span><span lang="zh-CN">整理并填写产品准入材料，起草部分合同内容，协助处理日常运营与财务事务。</span></li></ul></div></article>
 </section>
 <section id="fieldwork">
-<small>06  /  FIELDWORK</small>
-<h2><span lang="en">Fieldwork</span><span lang="zh-CN">社会实践</span></h2>
+<h2>06 / <span lang="en">FIELDWORK</span><span lang="zh-CN">社会实践</span></h2>
 <article><time>2026</time><div><h3><span lang="en">Renmin University of China’s “Collaborative Education” Fieldwork Project</span><span lang="zh-CN">中国人民大学“协同育人”实践项目</span></h3>
 <em><span lang="en">Team member · Interviews and questionnaires</span><span lang="zh-CN">组员 · 访谈与问卷调研</span></em>
 <ul><li><span lang="en">Our team used interviews and questionnaires to study how high school graduates choose a university and a major.</span><span lang="zh-CN">通过访谈和问卷，调研高中毕业生如何选择高校和专业。</span></li>
 <li><span lang="en">We examined what guidance students need when comparing programs and planning their careers.</span><span lang="zh-CN">梳理学生在比较专业和规划职业时需要的指导，为高校与高中开展有针对性的升学服务提供参考。</span></li></ul></div></article>
 </section>
 <section id="campus">
-<small>07  /  CAMPUS</small>
-<h2><span lang="en">Student organizations</span><span lang="zh-CN">学生工作</span></h2>
+<h2>07 / <span lang="en">CAMPUS</span><span lang="zh-CN">学生工作</span></h2>
 <article><time>2025–</time><div><h3><span lang="en">Student Art Troupe, Renmin University of China</span><span lang="zh-CN">中国人民大学学生艺术团</span></h3>
 <em><span lang="en">Staff member · Production and coordination</span><span lang="zh-CN">干事 · 演出制作与协调</span></em>
 <ul><li><span lang="en">I helped produce the winter, spring and graduation concerts and coordinated arrangements with the teams involved.</span><span lang="zh-CN">参与冬季专场、春季专场和毕业专场的筹办，负责演出制作及相关沟通协调。</span></li></ul></div></article>
@@ -111,6 +104,7 @@ try{const saved=JSON.parse(localStorage.getItem('cc-view'));if(saved)display(...
 document.querySelector('#language').onclick=()=>display(root.lang==='en'?'zh-CN':'en',root.classList.contains('light'));
 theme.onclick=()=>display(root.lang,!root.classList.contains('light'));
 </script></body></html>
+
 
 
 
