@@ -34,7 +34,7 @@ section:last-child{margin-bottom:0}footer{border:none}
 @media(max-width:380px){header,nav{gap:7px;font-size:14px}h1{font-size:26px}}ul{padding-left:1.12em;margin:12px 0 0}li+li{margin-top:7px}li::marker{color:var(--green)}section:target h2{border-bottom:1px solid var(--green)}
 @media(max-width:1120px){header{flex-wrap:wrap;padding:12px 0;gap:10px}header b{display:block}nav{order:3;width:100%;justify-content:space-between;gap:10px;flex-wrap:wrap}nav a{padding:4px 0}}
 @media(max-width:760px){nav{display:grid;grid-template-columns:repeat(4,auto);row-gap:2px;font-size:clamp(12px,3.7vw,16px)}}
-</style></head>
+aside address{font:16px/1.7 var(--ui);margin:8px 0;overflow-wrap:anywhere}aside address a{display:block;width:fit-content;max-width:100%}</style></head>
 <body id="top">
 <header><b>CC.</b><nav><a href="#about"><span lang="en">About</span><span lang="zh-CN">简介</span></a><a href="#publications"><span lang="en">Publications</span><span lang="zh-CN">论文</span></a><a href="#research"><span lang="en">Research</span><span lang="zh-CN">科研</span></a><a href="#competitions"><span lang="en">Competitions</span><span lang="zh-CN">竞赛</span></a><a href="#experience"><span lang="en">Internships</span><span lang="zh-CN">实习</span></a><a href="#certifications"><span lang="en">Credentials</span><span lang="zh-CN">认证</span></a><a href="#campus"><span lang="en">Campus</span><span lang="zh-CN">学生工作</span></a><a href="#fieldwork"><span lang="en">Fieldwork</span><span lang="zh-CN">实践</span></a></nav>
 <div class="switch"><button id="language" aria-label="Switch to Chinese"><span lang="en">Chinese</span><span lang="zh-CN">English</span></button><button id="theme" aria-label="Switch theme">☼</button></div></header>
@@ -43,6 +43,10 @@ section:last-child{margin-bottom:0}footer{border:none}
 <h1>Corbin Chen</h1>
 <div><span lang="en">Undergraduate · FinTech</span><span lang="zh-CN">金融科技专业本科生</span></div><div><span lang="en">School of Finance</span><span lang="zh-CN">财政金融学院</span></div><div><span lang="en">Renmin University of China</span><span lang="zh-CN">中国人民大学</span></div>
 <div class="meta"><code>Python · C++</code><br> <span><span lang="en">English &amp; Mandarin</span><span lang="zh-CN">中文与英语</span></span></div>
+<address>
+<a href="mailto:vedalpyezek8140@gmail.com">vedalpyezek8140@gmail.com</a>
+<a href="mailto:2025200684@ruc.edu.cn">2025200684@ruc.edu.cn</a>
+</address>
 <a href="https://github.com/corbin-chen">GitHub ↗</a></aside>
 <div><section id="about">
 <h2>01 / <span lang="en">PROFILE</span><span lang="zh-CN">关于我</span></h2>
@@ -112,6 +116,7 @@ try{const saved=JSON.parse(localStorage.getItem('cc-view'));if(saved)display(...
 document.querySelector('#language').onclick=()=>display(root.lang==='en'?'zh-CN':'en',root.classList.contains('light'));
 theme.onclick=()=>display(root.lang,!root.classList.contains('light'));
 </script></body></html>
+
 
 
 
